@@ -5,7 +5,5 @@ import 'di.config.dart';
 
 final getIt = GetIt.instance;
 
-/// Регистрирует все зависимости (AppDatabase, AntivirusesRepository, HomeBloc).
-/// Код регистрации генерируется в di.config.dart
 @InjectableInit()
 void setupDI() => getIt.init();

@@ -8,8 +8,6 @@ import '../../models/antivirus.dart';
 part 'home_event.dart';
 part 'home_state.dart';
 
-/// @injectable — DI регистрирует блок как factory
-/// (новый экземпляр при каждом getIt<HomeBloc>()).
 @injectable
 class HomeBloc extends Bloc<HomeEvent, HomeState> {
   final AntivirusesRepository repository;

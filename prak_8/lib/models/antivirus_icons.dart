@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// В БД иконка хранится строковым ключом, а в приложении используется
-/// константа Icons.* (так иконки корректно работают в release-сборке).
 const Map<String, IconData> antivirusIcons = {
   'security': Icons.security,
   'bug_report': Icons.bug_report,
