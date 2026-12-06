@@ -16,7 +16,6 @@ import 'package:path_provider_android/path_provider_android.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Ручная регистрация: автоматически Dart-часть плагина не подключается
   if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
     PathProviderAndroid.registerWith();
   }
