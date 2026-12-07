@@ -75,7 +75,6 @@ class _RegisterPageState extends State<RegisterPage> {
                 children: [
                   const Icon(
                     Icons.person_add_alt_1,
-                    color: Colors.green,
                     size: 70,
                   ),
 
@@ -136,8 +135,6 @@ class _RegisterPageState extends State<RegisterPage> {
                   ElevatedButton(
                     onPressed: _register,
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: Colors.green,
-                      foregroundColor: Colors.white,
                       padding: const EdgeInsets.all(15),
                     ),
                     child: const Text('Зарегистрироваться'),

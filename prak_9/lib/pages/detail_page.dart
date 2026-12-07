@@ -52,7 +52,6 @@ class DetailPage extends StatelessWidget {
                   Icon(
                     icon,
                     size: 100,
-                    color: Colors.green,
                   ),
 
                 const SizedBox(height: 24),
@@ -60,7 +59,6 @@ class DetailPage extends StatelessWidget {
                 Icon(
                   icon,
                   size: 55,
-                  color: Colors.green,
                 ),
 
                 const SizedBox(height: 16),
@@ -91,8 +89,6 @@ class DetailPage extends StatelessWidget {
                   icon: const Icon(Icons.arrow_back),
                   label: const Text('Назад в каталог'),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.green,
-                    foregroundColor: Colors.white,
                     padding: const EdgeInsets.all(15),
                   ),
                 ),

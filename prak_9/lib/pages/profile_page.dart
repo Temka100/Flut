@@ -85,8 +85,6 @@ class ProfilePage extends StatelessWidget {
                           icon: const Icon(Icons.logout),
                           label: const Text('Выйти'),
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: Colors.red.shade50,
-                            foregroundColor: Colors.red.shade800,
                             elevation: 0,
                             padding: const EdgeInsets.symmetric(vertical: 24),
                           ),
