@@ -70,8 +70,6 @@ class _LoginPageState extends State<LoginPage> {
         actions: const [
           ThemeToggleAction(),
         ],
-        backgroundColor: Colors.green,
-        foregroundColor: Colors.white,
       ),
 
       body: Center(

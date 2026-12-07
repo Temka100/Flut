@@ -27,8 +27,6 @@ class DetailPage extends StatelessWidget {
         actions: const [
           ThemeToggleAction(),
         ],
-        backgroundColor: Colors.green,
-        foregroundColor: Colors.white,
       ),
 
       body: Center(

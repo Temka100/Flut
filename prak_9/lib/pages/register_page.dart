@@ -58,8 +58,6 @@ class _RegisterPageState extends State<RegisterPage> {
         actions: const [
           ThemeToggleAction(),
         ],
-        backgroundColor: Colors.green,
-        foregroundColor: Colors.white,
       ),
 
       body: Center(
