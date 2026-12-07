@@ -36,8 +36,6 @@ class HomePage extends StatelessWidget {
           ThemeToggleAction(),
         ],
         centerTitle: true,
-        backgroundColor: Colors.green,
-        foregroundColor: Colors.white,
       ),
 
       body: BlocBuilder<HomeBloc, HomeState>(
