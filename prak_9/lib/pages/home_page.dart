@@ -195,7 +195,6 @@ class HomePage extends StatelessWidget {
                 children: [
                   Icon(
                     Icons.security,
-                    color: Colors.green,
                   ),
                   SizedBox(width: 8),
                   Text(
@@ -228,7 +227,6 @@ class HomePage extends StatelessWidget {
                       child: ListTile(
                         leading: Icon(
                           antivirus.icon,
-                          color: Colors.green,
                         ),
                         title: Text(
                           antivirus.name,
@@ -243,7 +241,6 @@ class HomePage extends StatelessWidget {
                         ),
                         trailing: const Icon(
                           Icons.arrow_forward_ios,
-                          color: Colors.green,
                           size: 18,
                         ),
                         onTap: () {

@@ -87,7 +87,6 @@ class _LoginPageState extends State<LoginPage> {
                 children: [
                   const Icon(
                     Icons.security,
-                    color: Colors.green,
                     size: 75,
                   ),
 
@@ -127,8 +126,6 @@ class _LoginPageState extends State<LoginPage> {
                   ElevatedButton(
                     onPressed: _login,
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: Colors.green,
-                      foregroundColor: Colors.white,
                       padding: const EdgeInsets.all(15),
                     ),
                     child: const Text('Войти'),
